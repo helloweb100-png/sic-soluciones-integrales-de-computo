@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SIC Soluciones Integrales de Cómputo | Cómputo, redes y seguridad 24/7</title>
+<meta name="description" content="Reparación de equipos de cómputo, redes, alarmas monitoreadas 24/7, cámaras de videovigilancia, videoporteros, chapas inteligentes y muebles de oficina.">
+<meta name="theme-color" content="#F4F7FF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="SIC Soluciones Integrales de Cómputo | Cómputo, redes y seguridad 24/7">
+<meta property="og:description" content="Cómputo, redes, alarmas monitoreadas 24/7, cámaras, videoporteros, chapas inteligentes y muebles de oficina. Una sola puerta para que todo funcione y esté protegido.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<script>
+/* Marca JS activo y respaldo absoluto: si el script principal falla, nada queda oculto */
+document.documentElement.classList.add('js');
+setTimeout(function(){document.documentElement.classList.add('rv-all','hero-in','loaded');},5000);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"SIC Soluciones Integrales de Cómputo",
+  "description":"Mantenimiento y reparación de equipos de cómputo, instalación de redes, venta de equipo, impresoras, consumibles y accesorios, alarmas monitoreadas 24/7, cámaras de videovigilancia, videoporteros, chapas inteligentes y muebles de oficina.",
+  "telephone":"+52 965 100 0261",
+  "logo":"assets/logo.png",
+  "image":"assets/logo.png",
+  "hasOfferCatalog":{
+    "@type":"OfferCatalog",
+    "name":"Servicios y productos SIC",
+    "itemListElement":[
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mantenimiento y reparación de equipos de cómputo"} },
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Instalación de redes"} },
+      {"@type":"Offer","itemOffered":{"@type":"Product","name":"Venta de equipo de cómputo"} },
+      {"@type":"Offer","itemOffered":{"@type":"Product","name":"Venta de impresoras, consumibles y accesorios"} },
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Venta e instalación de sistemas de alarma monitoreados 24/7 para casas y negocios"} },
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Venta e instalación de sistemas de cámaras de videovigilancia"} },
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Venta e instalación de videoporteros y chapas inteligentes"} },
+      {"@type":"Offer","itemOffered":{"@type":"Product","name":"Venta de muebles de oficina"} }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"¿Instalan lo que venden?","acceptedAnswer":{"@type":"Answer","text":"Sí. En alarmas, cámaras de videovigilancia, videoporteros y chapas inteligentes hacemos venta e instalación."} },
+    {"@type":"Question","name":"¿Las alarmas se monitorean?","acceptedAnswer":{"@type":"Answer","text":"Sí, los sistemas de alarma para casas y negocios se monitorean 24/7."} },
+    {"@type":"Question","name":"¿Atienden casas y negocios?","acceptedAnswer":{"@type":"Answer","text":"Sí. Las alarmas son para casas o negocios, y el cómputo, las redes y la oficina se adaptan a lo que necesites."} },
+    {"@type":"Question","name":"¿Puedo pedir solo un servicio?","acceptedAnswer":{"@type":"Answer","text":"Claro: una reparación, una impresora, una red o un sistema completo. Tú decides."} },
+    {"@type":"Question","name":"¿Cómo pido una cotización?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp o llena el formulario: se abre una conversación con tu solicitud ya redactada."} }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ CARGADOR ============ -->
+<div class="loader" id="loader" role="status" aria-label="Cargando SIC">
+  <div class="lo-box">
+    <svg class="lo-ring" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="92" fill="none" stroke="#D9E1F5" stroke-width="2"/>
+      <circle class="lo-arc" cx="100" cy="100" r="92" fill="none" stroke="url(#gl)" stroke-width="3" stroke-linecap="round" pathLength="100"/>
+      <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#1F4FE0"/><stop offset=".55" stop-color="#E4131E"/><stop offset="1" stop-color="#FFA400"/></linearGradient></defs>
+    </svg>
+    <div class="lo-orbs" aria-hidden="true">
+      <span class="orb amber lo-o lo-a"></span>
+      <span class="orb blue lo-o lo-b"></span>
+      <span class="orb red lo-o lo-r"></span>
+    </div>
+  </div>
+  <p class="lo-count mono"><span id="loNum">000</span></p>
+  <p class="lo-msg mono" id="loMsg">CONECTANDO REDES…</p>
+</div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<!-- ============ NAVEGACIÓN ============ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#inicio" aria-label="SIC, inicio">
+      <img src="assets/logo.png" width="36" height="37" alt="Logotipo de SIC Soluciones Integrales de Cómputo">
+      <span>SIC</span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#triada">Servicios</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#redes">Redes</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-sm btn-p nav-cta" href="#contacto" data-wa="Hola, vengo de su página web. Quiero información.">Hablemos</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#triada" style="--i:0">Servicios</a>
+    <a href="#seguridad" style="--i:1">Seguridad</a>
+    <a href="#redes" style="--i:2">Redes</a>
+    <a href="#equipo" style="--i:3">Equipo</a>
+    <a href="#proceso" style="--i:4">Proceso</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <a class="btn btn-p btn-lg" style="--i:6" href="#contacto" data-wa="Hola, vengo de su página web. Quiero información.">Hablemos por WhatsApp</a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero-bg" aria-hidden="true"><i class="m1"></i><i class="m2"></i><i class="m3"></i><i class="grid"></i></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-txt">
+      <p class="pill hr"><i class="rec"></i> Monitoreo de alarmas 24/7</p>
+      <p class="eyebrow mono hr">SIC · Soluciones Integrales de Cómputo</p>
+      <h1 id="h1" class="h1">
+        <span class="ln"><span class="w"><span style="--i:0">Tu</span></span> <span class="w"><span style="--i:1">tecnología,</span></span> <span class="w"><span style="--i:2">tu</span></span></span>
+        <span class="ln"><span class="w"><span style="--i:3">seguridad</span></span> <span class="w"><span style="--i:4">y</span></span> <span class="w"><span style="--i:5">tu</span></span> <span class="w"><span style="--i:6">oficina,</span></span></span>
+        <span class="ln"><span class="w"><span style="--i:7"><em class="acc">en una sola mano.</em></span></span></span>
+      </h1>
+      <p class="lead hr">Reparamos y vendemos equipo de cómputo, instalamos redes, alarmas monitoreadas, cámaras, videoporteros y chapas inteligentes. Una sola puerta para que tu casa o negocio funcione y esté protegido.</p>
+      <div class="btns hr">
+        <a class="btn btn-p btn-lg" href="#contacto" data-wa="Hola, vengo de su página web. Quiero mi solución hoy: ¿me pueden orientar?"><span>Quiero mi solución hoy</span><b class="arr" aria-hidden="true">→</b></a>
+        <a class="btn btn-s btn-lg" href="#triada"><span>Ver qué podemos resolver</span><b class="arr" aria-hidden="true">→</b></a>
+      </div>
+      <ul class="chips hr" aria-label="Áreas de SIC">
+        <li><i style="--c:#1F4FE0"></i>Cómputo y redes</li>
+        <li><i style="--c:#E4131E"></i>Seguridad 24/7</li>
+        <li><i style="--c:#FFA400"></i>Equipo y oficina</li>
+      </ul>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="radar"></div>
+      <i class="pulse-ring r1"></i><i class="pulse-ring r2"></i><i class="pulse-ring r3"></i>
+      <div class="orbit o1"><svg viewBox="0 0 100 100"><path id="ep1" d="M6,50 a44,18 0 1,0 88,0 a44,18 0 1,0 -88,0" fill="none" stroke="#1F4FE0" stroke-opacity=".35" stroke-width=".35" stroke-dasharray="1.2 1.6"/><circle r="1.6" fill="#1F4FE0"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#ep1"/></animateMotion></circle><circle r="1.1" fill="#FFA400"><animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite"><mpath href="#ep1"/></animateMotion></circle></svg></div>
+      <div class="orbit o2"><svg viewBox="0 0 100 100"><path id="ep2" d="M10,50 a40,24 0 1,0 80,0 a40,24 0 1,0 -80,0" fill="none" stroke="#E4131E" stroke-opacity=".3" stroke-width=".35" stroke-dasharray="1.2 1.6"/><circle r="1.5" fill="#E4131E"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#ep2"/></animateMotion></circle></svg></div>
+      <div class="tilt" id="tilt">
+        <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#1F4FE0"/><stop offset=".6" stop-color="#E4131E"/><stop offset="1" stop-color="#FFA400"/></linearGradient></defs>
+          <path d="M50,26 L33,60" stroke="#8EA6E8" stroke-width=".3" fill="none"/>
+          <path d="M50,26 L67,60" stroke="#8EA6E8" stroke-width=".3" fill="none"/>
+          <path d="M33,60 L67,60" stroke="#8EA6E8" stroke-width=".3" fill="none"/>
+          <path class="pl" d="M50,26 L33,60" stroke="url(#lg)" stroke-width=".8" fill="none" pathLength="100"/>
+          <path class="pl p2" d="M33,60 L67,60" stroke="url(#lg)" stroke-width=".8" fill="none" pathLength="100"/>
+          <path class="pl p3" d="M67,60 L50,26" stroke="url(#lg)" stroke-width=".8" fill="none" pathLength="100"/>
+        </svg>
+        <div class="cluster">
+          <div class="pos pa"><span class="orb amber fl1"></span></div>
+          <div class="pos pb"><span class="orb blue fl2"></span></div>
+          <div class="pos pr"><span class="orb red fl3"></span></div>
+        </div>
+        <span class="gchip gc1"><span>Cómputo y redes</span></span>
+        <span class="gchip gc2"><span>Seguridad 24/7</span></span>
+        <span class="gchip gc3"><span>Equipo y oficina</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="scrollhint hr" aria-hidden="true"><span>Desliza</span><i></i></div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="mq mq1"><div class="mq-t">
+      <span>Mantenimiento</span><i class="orb blue"></i><span>Redes</span><i class="orb red"></i><span>Alarmas 24/7</span><i class="orb amber"></i><span>Videovigilancia</span><i class="orb blue"></i><span>Videoporteros</span><i class="orb red"></i><span>Chapas inteligentes</span><i class="orb amber"></i><span>Impresoras</span><i class="orb blue"></i><span>Consumibles</span><i class="orb red"></i><span>Muebles de oficina</span><i class="orb amber"></i>
+      <span>Mantenimiento</span><i class="orb blue"></i><span>Redes</span><i class="orb red"></i><span>Alarmas 24/7</span><i class="orb amber"></i><span>Videovigilancia</span><i class="orb blue"></i><span>Videoporteros</span><i class="orb red"></i><span>Chapas inteligentes</span><i class="orb amber"></i><span>Impresoras</span><i class="orb blue"></i><span>Consumibles</span><i class="orb red"></i><span>Muebles de oficina</span><i class="orb amber"></i>
+    </div></div>
+    <div class="mq mq2"><div class="mq-t out">
+      <span>Todo conectado</span><span>Todo protegido</span><span>Todo en orden</span><span>Todo conectado</span><span>Todo protegido</span><span>Todo en orden</span><span>Todo conectado</span><span>Todo protegido</span><span>Todo en orden</span><span>Todo conectado</span><span>Todo protegido</span><span>Todo en orden</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ S1 MANIFIESTO ============ -->
+<section class="manif" id="manifiesto" aria-labelledby="manif-h" data-scrub="manif" data-pin>
+  <div class="manif-st">
+    <i class="bo bo1 orb blue" aria-hidden="true"></i><i class="bo bo2 orb red" aria-hidden="true"></i><i class="bo bo3 orb amber" aria-hidden="true"></i>
+    <div class="wrap">
+      <h2 id="manif-h" class="sr">Nuestra promesa</h2>
+      <p class="manif-t" id="manifT" aria-label="Un negocio avanza cuando la computadora enciende, la red no se cae y todo lo importante está vigilado. Nosotros nos encargamos de que así sea, para que tú te encargues de lo tuyo.">
+        <span class="mw">Un</span> <span class="mw">negocio</span> <span class="mw">avanza</span> <span class="mw">cuando</span>
+        <span class="mk k1"><span class="mw">la</span> <span class="mw">computadora</span> <span class="mw">enciende,</span></span>
+        <span class="mk k1"><span class="mw">la</span> <span class="mw">red</span> <span class="mw">no</span> <span class="mw">se</span> <span class="mw">cae</span></span>
+        <span class="mw">y</span> <span class="mw">todo</span> <span class="mw">lo</span> <span class="mw">importante</span> <span class="mw">está</span>
+        <span class="mk k2"><span class="mw">vigilado.</span></span>
+        <span class="mw">Nosotros</span> <span class="mw">nos</span> <span class="mw">encargamos</span> <span class="mw">de</span> <span class="mw">que</span> <span class="mw">así</span> <span class="mw">sea,</span> <span class="mw">para</span> <span class="mw">que</span>
+        <span class="mk k3" id="mkLast"><span class="mw">tú</span> <span class="mw">te</span> <span class="mw">encargues</span> <span class="mw">de</span> <span class="mw">lo</span> <span class="mw">tuyo.</span></span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S2 TRÍADA ============ -->
+<section class="tri" id="triada" aria-labelledby="tri-h" data-scrub="tri" data-pin>
+  <div class="tri-st">
+    <div class="wrap tri-grid">
+      <div class="tri-stage" id="triStage" aria-hidden="true">
+        <span class="orb blue tz tz-b" data-i="1"></span>
+        <span class="orb red tz tz-r" data-i="2"></span>
+        <span class="orb amber tz tz-a" data-i="0"></span>
+        <img class="tri-logo" src="assets/logo.png" width="120" height="125" alt="" loading="lazy">
+      </div>
+      <div class="tri-side">
+        <p class="label mono rv">Nuestro núcleo</p>
+        <h2 id="tri-h" class="h2 rv">Tres esferas. <em class="acc">Un solo ecosistema.</em></h2>
+        <div class="tri-panels" id="triPanels">
+          <article class="tp tp-b" data-k="0">
+            <span class="orb blue tp-orb" aria-hidden="true"></span>
+            <p class="tp-n mono">01 · Cómputo y redes</p>
+            <h3>Que tus equipos trabajen cuando tú lo necesitas.</h3>
+            <ul><li>Mantenimiento y reparación de equipos de cómputo</li><li>Instalación de redes</li><li>Venta de equipo de cómputo</li></ul>
+            <a class="btn btn-p" href="#contacto" data-wa="Hola, vengo de su página. Quiero mi equipo de cómputo o mi red funcionando. ¿Me pueden ayudar?"><span>Quiero mi equipo funcionando</span><b class="arr" aria-hidden="true">→</b></a>
+          </article>
+          <article class="tp tp-r" data-k="1">
+            <span class="orb red tp-orb" aria-hidden="true"></span>
+            <p class="tp-n mono">02 · Seguridad 24/7</p>
+            <h3>Tu casa y tu local, vigilados todo el día.</h3>
+            <ul><li>Alarmas monitoreadas 24/7</li><li>Cámaras de videovigilancia</li><li>Videoporteros y chapas inteligentes</li></ul>
+            <a class="btn btn-r" href="#contacto" data-wa="Hola, vengo de su página. Quiero dormir tranquilo: me interesa un sistema de seguridad. ¿Me pueden orientar?"><span>Quiero dormir tranquilo</span><b class="arr" aria-hidden="true">→</b></a>
+          </article>
+          <article class="tp tp-a" data-k="2">
+            <span class="orb amber tp-orb" aria-hidden="true"></span>
+            <p class="tp-n mono">03 · Equipo y oficina</p>
+            <h3>Todo para equipar y mantener tu espacio.</h3>
+            <ul><li>Impresoras</li><li>Consumibles y accesorios</li><li>Muebles de oficina</li></ul>
+            <a class="btn btn-a" href="#contacto" data-wa="Hola, vengo de su página. Quiero equipar mi espacio: impresoras, consumibles, accesorios o muebles. ¿Me pueden cotizar?"><span>Quiero equipar mi espacio</span><b class="arr" aria-hidden="true">→</b></a>
+          </article>
+        </div>
+        <ol class="tri-ind mono" id="triInd" aria-hidden="true">
+          <li style="--c:#1F4FE0"><i></i>Cómputo</li><li style="--c:#E4131E"><i></i>Seguridad</li><li style="--c:#FFA400"><i></i>Oficina</li>
+          <span class="bar"><b id="triBar"></b></span>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 SEGURIDAD ============ -->
+<section class="sec dark seg" id="seguridad" aria-labelledby="seg-h" data-scrub="seg">
+  <div class="seg-bg" aria-hidden="true"></div>
+  <div class="wrap seg-grid">
+    <div class="seg-txt">
+      <p class="label mono rv">Seguridad electrónica</p>
+      <h2 id="seg-h" class="h2 rv">Mientras tú vives, trabajas o descansas, <em class="acc">alguien vigila.</em></h2>
+      <p class="body rv">Vendemos e instalamos sistemas de alarma para casas y negocios con monitoreo 24/7, cámaras de videovigilancia, videoporteros y chapas inteligentes.</p>
+      <ul class="seg-list rv">
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z M10 21h4"/></svg>Alarmas monitoreadas 24/7</li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M3 8h11v8H3z M14 11l6-3v8l-6-3"/></svg>Cámaras de videovigilancia</li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M7 3h10v18H7z M12 9a2.5 2.5 0 1 0 .01 0 M10 17h4"/></svg>Videoporteros</li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 7 0v3 M12 15v2"/></svg>Chapas inteligentes</li>
+      </ul>
+      <a class="btn btn-w btn-lg rv" href="#contacto" data-wa="Hola, vengo de su página. Estoy listo para proteger lo mío: casa o negocio. ¿Me pueden cotizar un sistema de seguridad?"><span>Estoy listo para proteger lo mío</span><b class="arr" aria-hidden="true">→</b></a>
+    </div>
+    <div class="seg-wall">
+      <div class="wall" id="wall" aria-hidden="true">
+        <div class="cam" style="--d:0s;--s:5.2s"><div class="cam-v"><svg viewBox="0 0 160 100" fill="none" stroke="#6FA6FF" stroke-opacity=".7" stroke-width="1.2"><path d="M55 92V22h50v70 M55 92h-12 M105 92h12 M96 58h4"/></svg></div><span class="cam-l mono">CAM 01 · ENTRADA</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+        <div class="cam" style="--d:.12s;--s:6.4s"><div class="cam-v"><svg viewBox="0 0 160 100" fill="none" stroke="#6FA6FF" stroke-opacity=".7" stroke-width="1.2"><path d="M20 20h120 M20 48h120 M20 76h120 M28 20v-0 M30 20v56 M80 20v56 M130 20v56 M34 36h18v12H34z M86 60h24v16H86z"/></svg></div><span class="cam-l mono">CAM 02 · BODEGA</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+        <div class="cam" style="--d:.24s;--s:4.6s"><div class="cam-v"><svg viewBox="0 0 160 100" fill="none" stroke="#6FA6FF" stroke-opacity=".7" stroke-width="1.2"><path d="M25 70h110 M35 70V90 M125 70V90 M60 70V48h40v22 M70 48l10-8 10 8 M110 62h14v8"/></svg></div><span class="cam-l mono">CAM 03 · CAJA</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+        <div class="cam cam-ph" style="--d:.36s;--s:7s"><div class="cam-v"><img src="https://images.unsplash.com/photo-1582139329536-e7284fece509?auto=format&fit=crop&w=800&q=80" width="800" height="533" alt="Puerta de bóveda de acero, símbolo de seguridad" loading="lazy"></div><span class="cam-l mono">CAM 04 · RESGUARDO</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+        <div class="cam cam-ph2" style="--d:.48s;--s:5.8s"><div class="cam-v"><img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=80" width="800" height="533" alt="Chapa inteligente de puerta controlada desde un celular" loading="lazy"></div><span class="cam-l mono">ACCESO · CHAPA INTELIGENTE</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+        <div class="cam cam-arm" style="--d:.6s;--s:6.8s"><div class="cam-v"><div class="armed"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b class="mono">ALARMA ARMADA</b></div></div><span class="cam-l mono">SISTEMA · ALARMA</span><span class="cam-t mono"><i class="rec"></i><b class="clk">00:00:00</b></span></div>
+      </div>
+      <p class="note mono">Imágenes ilustrativas</p>
+      <div class="ring247" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="none" stroke="#1B2A66" stroke-width="2"/><g class="spin"><circle id="ringArc" cx="100" cy="100" r="88" fill="none" stroke="url(#gl2)" stroke-width="4" stroke-linecap="round" pathLength="1" transform="rotate(-90 100 100)"/></g><defs><linearGradient id="gl2" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#4D8DFF"/><stop offset=".55" stop-color="#E4131E"/><stop offset="1" stop-color="#FFD21F"/></linearGradient></defs></svg>
+        <span class="r247">24<small>/</small>7</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 REDES ============ -->
+<section class="redes" id="redes" aria-labelledby="red-h" data-scrub="redes" data-pin>
+  <div class="redes-st">
+    <div class="expand" id="expand">
+      <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=80" width="1600" height="1067" alt="Racks de servidores con cableado de red organizado" loading="lazy">
+      <div class="veil"></div>
+      <svg class="datalines" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
+        <path class="dl" d="M0,12 C25,12 30,28 55,28 S85,10 100,10" pathLength="100"/>
+        <path class="dl d2" d="M0,30 C20,30 35,16 60,16 S88,32 100,32" pathLength="100"/>
+        <path class="dl d3" d="M0,22 L40,22 L52,8 L100,8" pathLength="100"/>
+      </svg>
+    </div>
+    <div class="redes-txt wrap">
+      <p class="label mono lt" id="redLabel">Redes y conectividad</p>
+      <h2 id="red-h" class="h2 split"><span class="s-l" id="sL">Redes que</span> <span class="s-r" id="sR">no se caen.</span></h2>
+      <p class="body lt" id="redP">Instalamos redes para que tus equipos, tus cámaras y tu operación estén siempre conectados.</p>
+      <ul class="rcards">
+        <li class="glass rc rv"><b class="mono">01</b>Instalación de redes</li>
+        <li class="glass rc rv"><b class="mono">02</b>Equipos listos para trabajar</li>
+        <li class="glass rc rv"><b class="mono">03</b>Soporte cuando algo falla</li>
+      </ul>
+      <a class="btn btn-w btn-lg rv" id="redCta" href="#contacto" data-wa="Hola, vengo de su página. Quiero una red que sí funcione. ¿Me pueden ayudar con la instalación?"><span>Quiero una red que sí funcione</span><b class="arr" aria-hidden="true">→</b></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 MANTENIMIENTO ============ -->
+<section class="sec mant" id="mantenimiento" aria-labelledby="mant-h" data-scrub="mant">
+  <div class="wrap mant-grid">
+    <div class="mant-fig rv">
+      <div class="mant-ph" id="mantPh">
+        <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=1200&q=80" width="1200" height="1500" alt="Interior de una computadora con enfriamiento líquido y tarjeta de video" loading="lazy">
+        <i class="scan" aria-hidden="true"></i>
+        <button class="hot hp1" type="button" aria-label="Enfriamiento"><i></i><span class="glass">Enfriamiento</span></button>
+        <button class="hot hp2" type="button" aria-label="Tarjeta de video"><i></i><span class="glass">Tarjeta de video</span></button>
+        <button class="hot hp3" type="button" aria-label="Tarjeta madre"><i></i><span class="glass">Tarjeta madre</span></button>
+      </div>
+    </div>
+    <div class="mant-txt">
+      <p class="label mono rv">Mantenimiento y reparación</p>
+      <h2 id="mant-h" class="h2 rv">Tu equipo lento o descompuesto <em class="acc">tiene solución.</em></h2>
+      <p class="body rv">Diagnosticamos, reparamos y damos mantenimiento a equipos de cómputo. Y si ya no conviene repararlo, te vendemos uno nuevo.</p>
+      <ol class="steps" id="steps">
+        <li class="step rv"><b class="mono">01</b><div><h3>Diagnóstico</h3><p>Revisamos tu equipo y te decimos qué tiene y qué conviene hacer.</p></div></li>
+        <li class="step rv"><b class="mono">02</b><div><h3>Reparación</h3><p>Lo arreglamos o, si ya no vale la pena, te ofrecemos uno nuevo.</p></div></li>
+        <li class="step rv"><b class="mono">03</b><div><h3>Mantenimiento preventivo</h3><p>Lo dejamos limpio y en forma para que no te falle de nuevo.</p></div></li>
+      </ol>
+      <a class="btn btn-p btn-lg rv" href="#contacto" data-wa="Hola, vengo de su página. Quiero que revisen mi equipo de cómputo. ¿Cómo lo hacemos?"><span>Quiero que revisen mi equipo</span><b class="arr" aria-hidden="true">→</b></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 EQUIPO Y OFICINA ============ -->
+<section class="eq" id="equipo" aria-labelledby="eq-h" data-scrub="eq" data-pin>
+  <div class="eq-st">
+    <div class="wrap eq-head">
+      <p class="label mono rv">Equipo, consumibles y oficina</p>
+      <h2 id="eq-h" class="h2 rv">Todo lo que tu espacio necesita, <em class="acc">a un mensaje.</em></h2>
+    </div>
+    <div class="eq-vp" id="eqVp">
+      <ul class="eq-track" id="eqTrack">
+        <li class="card" data-tilt>
+          <div class="card-ph"><img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=80" width="900" height="1100" alt="Impresora multifuncional sobre un escritorio" loading="lazy" style="object-position:50% 55%"></div>
+          <div class="card-b"><span class="mono">01/05</span><h3>Impresoras</h3><p>Imprime sin complicaciones.</p><a class="lnk" href="#contacto" data-wa="Hola, vengo de su página. Lo quiero: me interesan las impresoras.">Lo quiero →</a></div>
+          <i class="shine" aria-hidden="true"></i>
+        </li>
+        <li class="card" data-tilt>
+          <div class="card-ph art ink" aria-hidden="true">
+            <svg viewBox="0 0 200 240"><g><path class="drop dc" d="M45 20c12 22 18 32 18 44a18 18 0 0 1-36 0c0-12 6-22 18-44z" fill="#00B7E8"/><path class="drop dm" d="M85 20c12 22 18 32 18 44a18 18 0 0 1-36 0c0-12 6-22 18-44z" fill="#E4157F"/><path class="drop dy" d="M125 20c12 22 18 32 18 44a18 18 0 0 1-36 0c0-12 6-22 18-44z" fill="#FFD21F"/><path class="drop dk" d="M165 20c12 22 18 32 18 44a18 18 0 0 1-36 0c0-12 6-22 18-44z" fill="#1a1f33"/></g>
+            <g stroke-width="2"><rect x="28" y="150" width="30" height="64" rx="8" fill="#00B7E8"/><rect x="66" y="150" width="30" height="64" rx="8" fill="#E4157F"/><rect x="104" y="150" width="30" height="64" rx="8" fill="#FFD21F"/><rect x="142" y="150" width="30" height="64" rx="8" fill="#1a1f33"/></g>
+            <g fill="#fff" font-family="JetBrains Mono,monospace" font-size="12" font-weight="500" text-anchor="middle"><text x="43" y="188">C</text><text x="81" y="188">M</text><text x="119" y="188" fill="#0A1230">Y</text><text x="157" y="188">K</text></g></svg>
+          </div>
+          <div class="card-b"><span class="mono">02/05</span><h3>Consumibles</h3><p>Tinta y tóner siempre a la mano.</p><a class="lnk" href="#contacto" data-wa="Hola, vengo de su página. Lo quiero: necesito consumibles (tinta o tóner).">Lo quiero →</a></div>
+          <i class="shine" aria-hidden="true"></i>
+        </li>
+        <li class="card" data-tilt>
+          <div class="card-ph art acc-bg" aria-hidden="true">
+            <svg viewBox="0 0 200 240" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g class="fa"><rect x="62" y="30" width="46" height="74" rx="22"/><path d="M85 30v30 M62 60h46"/></g><g class="fb"><rect x="22" y="130" width="156" height="56" rx="10"/><path d="M40 148h12 M62 148h12 M84 148h12 M106 148h12 M128 148h12 M150 148h12 M40 166h120"/></g><path class="fc" d="M108 70c40 0 60 10 60 40"/></svg>
+          </div>
+          <div class="card-b"><span class="mono">03/05</span><h3>Accesorios</h3><p>Los detalles que completan tu estación.</p><a class="lnk" href="#contacto" data-wa="Hola, vengo de su página. Lo quiero: me interesan los accesorios (mouse, teclado, cables).">Lo quiero →</a></div>
+          <i class="shine" aria-hidden="true"></i>
+        </li>
+        <li class="card" data-tilt>
+          <div class="card-ph"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80" width="900" height="1100" alt="Placa de circuitos electrónicos iluminada" loading="lazy" style="object-position:40% 50%"></div>
+          <div class="card-b"><span class="mono">04/05</span><h3>Equipo de cómputo</h3><p>Equipo listo para trabajar.</p><a class="lnk" href="#contacto" data-wa="Hola, vengo de su página. Lo quiero: busco equipo de cómputo.">Lo quiero →</a></div>
+          <i class="shine" aria-hidden="true"></i>
+        </li>
+        <li class="card" data-tilt>
+          <div class="card-ph"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80" width="900" height="1100" alt="Oficina moderna con mobiliario y áreas de trabajo" loading="lazy" style="object-position:30% 50%"></div>
+          <div class="card-b"><span class="mono">05/05</span><h3>Muebles de oficina</h3><p>Una oficina que da gusto trabajar.</p><a class="lnk" href="#contacto" data-wa="Hola, vengo de su página. Lo quiero: me interesan los muebles de oficina.">Lo quiero →</a></div>
+          <i class="shine" aria-hidden="true"></i>
+        </li>
+      </ul>
+    </div>
+    <div class="wrap"><div class="eq-bar" aria-hidden="true"><b id="eqBar"></b></div></div>
+  </div>
+</section>
+
+<!-- ============ S7 UNA SOLA PUERTA ============ -->
+<section class="sec puerta" id="una-puerta" aria-labelledby="pu-h" data-scrub="pu">
+  <div class="wrap">
+    <p class="label mono rv">Una sola puerta</p>
+    <h2 id="pu-h" class="h2 rv">Deja de buscar cuatro proveedores. <em class="acc">Encuentra uno.</em></h2>
+    <p class="hint mono rv">Arrastra y compara</p>
+    <div class="cmp rv" id="cmp" style="--x:50%">
+      <div class="cmp-l" aria-hidden="true">
+        <span class="tag mono">Sin SIC</span>
+        <svg class="tangle" viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M20,12 C50,5 70,30 82,14 M20,12 C40,40 60,20 82,50 M82,14 C60,50 30,20 20,48 M20,48 C50,58 70,40 82,50 M20,12 L20,48 M82,14 L82,50" fill="none" stroke="#8791B0" stroke-width=".4" stroke-dasharray="1.2 1.2"/></svg>
+        <span class="chaos c1">Quien arregla la computadora</span><span class="chaos c2">Quien instala las cámaras</span><span class="chaos c3">Quien vende la tinta</span><span class="chaos c4">Quien consigue los muebles</span>
+      </div>
+      <div class="cmp-r" aria-hidden="true">
+        <div class="cmp-rin">
+          <span class="tag mono tg2">Con SIC</span>
+          <svg class="clean" viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M50,30 L20,12 M50,30 L82,14 M50,30 L20,48 M50,30 L82,50" fill="none" stroke="#9DB4F5" stroke-width=".4"/><path class="pl" d="M50,30 L20,12" pathLength="100"/><path class="pl p2" d="M50,30 L82,14" pathLength="100"/><path class="pl p3" d="M50,30 L20,48" pathLength="100"/><path class="pl p4" d="M50,30 L82,50" pathLength="100"/></svg>
+          <div class="tri-mini"><span class="orb amber"></span><span class="orb blue"></span><span class="orb red"></span></div>
+          <span class="ok o1">Todo con SIC</span><span class="ok o2">Todo con SIC</span><span class="ok o3">Todo con SIC</span><span class="ok o4">Todo con SIC</span>
+        </div>
+      </div>
+      <div class="cmp-h" id="cmpH" aria-hidden="true"><i><svg viewBox="0 0 24 24" fill="none" stroke="#0B2FA6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6 M15 6l6 6-6 6"/></svg></i></div>
+      <input class="cmp-in" id="cmpIn" type="range" min="0" max="100" value="50" aria-label="Comparar sin SIC y con SIC">
+    </div>
+    <div class="center rv"><a class="btn btn-p btn-lg" href="#contacto" data-wa="Hola, vengo de su página. Quiero un solo proveedor para mi cómputo, seguridad y oficina."><span>Quiero un solo proveedor</span><b class="arr" aria-hidden="true">→</b></a></div>
+  </div>
+</section>
+
+<!-- ============ S8 PROCESO ============ -->
+<section class="sec proc" id="proceso" aria-labelledby="pr-h" data-scrub="proc">
+  <div class="wrap">
+    <p class="label mono rv">Así de simple</p>
+    <h2 id="pr-h" class="h2 rv">De tu mensaje a tu solución, <em class="acc">sin vueltas.</em></h2>
+    <div class="timeline" id="timeline">
+      <svg class="tl-line" viewBox="0 0 4 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="tlg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F4FE0"/><stop offset=".55" stop-color="#E4131E"/><stop offset="1" stop-color="#FFA400"/></linearGradient></defs><path d="M2,0 L2,100" stroke="#D9E1F5" stroke-width="3" fill="none" vector-effect="non-scaling-stroke"/><path id="tlPath" d="M2,0 L2,100" stroke="url(#tlg)" stroke-width="3" fill="none" vector-effect="non-scaling-stroke" pathLength="1"/></svg>
+      <ol>
+        <li class="tn rv"><span class="node orb blue" aria-hidden="true"></span><div class="tcard"><b class="mono">01</b><h3>Nos cuentas</h3><p>Escríbenos por WhatsApp y dinos qué necesitas.</p></div></li>
+        <li class="tn rv"><span class="node orb red" aria-hidden="true"></span><div class="tcard"><b class="mono">02</b><h3>Te proponemos</h3><p>Armamos la solución para tu casa, negocio u oficina.</p></div></li>
+        <li class="tn rv"><span class="node orb amber" aria-hidden="true"></span><div class="tcard"><b class="mono">03</b><h3>Instalamos o reparamos</h3><p>Vendemos, instalamos y dejamos todo funcionando.</p></div></li>
+        <li class="tn rv"><span class="node orb blue" aria-hidden="true"></span><div class="tcard"><b class="mono">04</b><h3>Te seguimos cuidando</h3><p>Y si es alarma, la monitoreamos 24/7.</p></div></li>
+      </ol>
+    </div>
+    <div class="center rv"><a class="btn btn-p btn-lg" href="#contacto" data-wa="Hola, vengo de su página. Empecemos hoy: quiero contarles qué necesito."><span>Empecemos hoy</span><b class="arr" aria-hidden="true">→</b></a></div>
+  </div>
+</section>
+
+<!-- ============ S9 ARMA TU SOLUCIÓN ============ -->
+<section class="sec arma" id="arma" aria-labelledby="ar-h">
+  <div class="wrap">
+    <p class="label mono rv">Arma tu solución</p>
+    <h2 id="ar-h" class="h2 rv">Dinos qué necesitas. <em class="acc">Nosotros armamos el resto.</em></h2>
+    <div class="arma-grid">
+      <div class="arma-ctl rv">
+        <p class="step-l mono">Paso 1 · ¿Para dónde es?</p>
+        <div class="seg-ctl" id="place" role="radiogroup" aria-label="Lugar">
+          <i class="seg-pill" id="placePill" aria-hidden="true"></i>
+          <button type="button" role="radio" aria-checked="false" data-v="casa">Casa</button>
+          <button type="button" role="radio" aria-checked="false" data-v="negocio">Negocio</button>
+          <button type="button" role="radio" aria-checked="false" data-v="oficina">Oficina</button>
+        </div>
+        <p class="step-l mono">Paso 2 · Elige lo que te interesa</p>
+        <div class="opts" id="opts">
+          <button type="button" class="opt" aria-pressed="false" data-k="alarma" data-t="Alarma monitoreada 24/7" data-c="r"><i class="ck"></i>Alarma monitoreada 24/7</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="camaras" data-t="Cámaras de videovigilancia" data-c="r"><i class="ck"></i>Cámaras de videovigilancia</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="portero" data-t="Videoportero" data-c="r"><i class="ck"></i>Videoportero</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="chapa" data-t="Chapa inteligente" data-c="r"><i class="ck"></i>Chapa inteligente</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="red" data-t="Red / WiFi" data-c="b"><i class="ck"></i>Red / WiFi</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="equipo" data-t="Equipo de cómputo" data-c="b"><i class="ck"></i>Equipo de cómputo</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="impresora" data-t="Impresora y consumibles" data-c="a"><i class="ck"></i>Impresora y consumibles</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="mantto" data-t="Mantenimiento o reparación" data-c="b"><i class="ck"></i>Mantenimiento o reparación</button>
+          <button type="button" class="opt" aria-pressed="false" data-k="muebles" data-t="Muebles de oficina" data-c="a"><i class="ck"></i>Muebles de oficina</button>
+        </div>
+      </div>
+      <aside class="ticket rv" aria-live="polite">
+        <p class="tk-h mono">Tu solución SIC</p>
+        <ul class="tk-list" id="tkList"><li class="tk-empty">Elige un lugar y los servicios que necesitas.</li></ul>
+        <div class="tk-sum"><span class="mono" id="tkCount">0 servicios</span><div class="tk-bar" aria-hidden="true"><i class="tb b" id="tbB"></i><i class="tb r" id="tbR"></i><i class="tb a" id="tbA"></i></div></div>
+        <a class="btn btn-w btn-lg" id="tkBtn" href="#contacto" aria-disabled="true" title="Elige al menos un servicio"><span>Quiero cotizar esta combinación</span><b class="arr" aria-hidden="true">→</b></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 FAQ ============ -->
+<section class="sec faq" id="faq" aria-labelledby="fq-h">
+  <div class="wrap faq-grid">
+    <div class="faq-h">
+      <p class="label mono rv">Preguntas rápidas</p>
+      <h2 id="fq-h" class="h2 rv">Lo que casi todos <em class="acc">nos preguntan.</em></h2>
+    </div>
+    <div class="faq-l rv">
+      <details><summary>¿Instalan lo que venden?<i aria-hidden="true"></i></summary><div class="ans"><p>Sí. En alarmas, cámaras de videovigilancia, videoporteros y chapas inteligentes hacemos venta e instalación.</p></div></details>
+      <details><summary>¿Las alarmas se monitorean?<i aria-hidden="true"></i></summary><div class="ans"><p>Sí, los sistemas de alarma para casas y negocios se monitorean 24/7.</p></div></details>
+      <details><summary>¿Atienden casas y negocios?<i aria-hidden="true"></i></summary><div class="ans"><p>Sí. Las alarmas son para casas o negocios, y el cómputo, las redes y la oficina se adaptan a lo que necesites.</p></div></details>
+      <details><summary>¿Puedo pedir solo un servicio?<i aria-hidden="true"></i></summary><div class="ans"><p>Claro: una reparación, una impresora, una red o un sistema completo. Tú decides.</p></div></details>
+      <details><summary>¿Cómo pido una cotización?<i aria-hidden="true"></i></summary><div class="ans"><p>Escríbenos por WhatsApp o llena el formulario: se abre una conversación con tu solicitud ya redactada.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 CONTACTO ============ -->
+<section class="sec dark cta" id="contacto" aria-labelledby="ct-h" data-scrub="cta">
+  <div class="cta-orbs" aria-hidden="true"><i class="orb amber co1"></i><i class="orb blue co2"></i><i class="orb red co3"></i></div>
+  <div class="wrap cta-grid">
+    <div class="cta-l">
+      <p class="label mono rv">Contacto</p>
+      <h2 id="ct-h" class="h2 rv">¿Listo para que todo funcione <em class="acc">y esté protegido?</em></h2>
+      <p class="body rv">Cuéntanos qué necesitas y te contestamos por WhatsApp.</p>
+      <div class="ct-card glass-d rv">
+        <p class="mono">WhatsApp y teléfono</p>
+        <a class="ct-tel" href="tel:+529651000261">+52 965 100 0261</a>
+        <a class="btn btn-w btn-lg" href="#contacto" data-wa="Hola, vengo de su página web. Quiero hablar con SIC ahora."><span>Quiero hablar con SIC ahora</span><b class="arr" aria-hidden="true">→</b></a>
+      </div>
+    </div>
+    <div class="cta-r">
+      <form class="form glass-d rv" id="form" novalidate>
+        <div class="fld"><label for="fNombre">Nombre *</label><input id="fNombre" name="nombre" type="text" autocomplete="name" placeholder="¿Cómo te llamas?" required><small class="err" id="eNombre" role="alert"></small></div>
+        <div class="fld"><label for="fServ">¿Qué necesitas? *</label>
+          <select id="fServ" name="servicio" required>
+            <option value="">Elige una opción</option>
+            <option>Mantenimiento o reparación de equipo de cómputo</option>
+            <option>Instalación de redes</option>
+            <option>Equipo de cómputo</option>
+            <option>Impresoras, consumibles y accesorios</option>
+            <option>Alarma monitoreada 24/7</option>
+            <option>Cámaras de videovigilancia</option>
+            <option>Videoportero o chapa inteligente</option>
+            <option>Muebles de oficina</option>
+            <option>Otro</option>
+          </select><small class="err" id="eServ" role="alert"></small></div>
+        <fieldset class="fld"><legend>Es para mi…</legend>
+          <div class="fchips" id="fPlace">
+            <label><input type="radio" name="lugar" value="casa"><span>Casa</span></label>
+            <label><input type="radio" name="lugar" value="negocio"><span>Negocio</span></label>
+            <label><input type="radio" name="lugar" value="oficina"><span>Oficina</span></label>
+          </div>
+        </fieldset>
+        <div class="fld"><label for="fMsg">Mensaje (opcional)</label><textarea id="fMsg" name="mensaje" rows="3" placeholder="Cuéntanos un poco más"></textarea></div>
+        <button class="btn btn-w btn-lg" type="submit" id="fSend"><span>Enviar mi solicitud por WhatsApp</span><b class="arr" aria-hidden="true">→</b></button>
+      </form>
+      <p class="nowa" id="noWa" hidden>Estamos terminando de activar nuestro WhatsApp. Mientras tanto, llámanos al +52 965 100 0261.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <span class="foot-big" aria-hidden="true" id="footBig">SIC</span>
+  <div class="wrap foot-grid">
+    <div class="foot-b">
+      <span class="logo-card"><img src="assets/logo.png" width="96" height="100" alt="Logotipo de SIC Soluciones Integrales de Cómputo" loading="lazy"></span>
+      <p>Cómputo, redes, seguridad y oficina en una sola mano.</p>
+    </div>
+    <nav aria-label="Pie de página"><h3 class="mono">Navegar</h3><a href="#triada">Servicios</a><a href="#seguridad">Seguridad</a><a href="#redes">Redes</a><a href="#equipo">Equipo</a><a href="#proceso">Proceso</a><a href="#contacto">Contacto</a></nav>
+    <div><h3 class="mono">Servicios</h3><ul><li>Mantenimiento y reparación</li><li>Instalación de redes</li><li>Alarmas monitoreadas 24/7</li><li>Cámaras y videoporteros</li><li>Chapas inteligentes</li><li>Impresoras y consumibles</li><li>Muebles de oficina</li></ul></div>
+    <div><h3 class="mono">WhatsApp</h3><a href="tel:+529651000261">+52 965 100 0261</a><a class="btn btn-sm btn-w" href="#contacto" data-wa="Hola, vengo de su página web. Quiero información.">Escríbenos</a></div>
+  </div>
+  <div class="wrap foot-bot"><p>© 2026 Soluciones Integrales de Cómputo (SIC). Todos los derechos reservados.</p><a class="totop mono" href="#inicio">Volver arriba ↑</a></div>
+</footer>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<a class="wa" id="waFloat" href="#contacto" data-wa="Hola, vengo de su página web. Quiero información." aria-label="Escribir por WhatsApp">
+  <span class="wa-lbl" id="waLbl">¿Hablamos?</span>
+  <span class="wa-ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.56 4.2 1.62 6.03L4 28l7.1-1.86a12 12 0 0 0 4.94 1.06h.01C22.68 27.2 28 21.8 28 15.16 28 8.5 22.68 3 16.04 3zm0 21.96h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.78.99 1.01-3.68-.24-.38a9.9 9.9 0 0 1-1.52-5.26c0-5.48 4.46-9.94 9.95-9.94 2.65 0 5.14 1.03 7.02 2.91a9.87 9.87 0 0 1 2.9 7.03c0 5.48-4.47 9.92-9.93 9.92zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg></span>
+</a>
+
+<noscript><style>.loader{display:none!important}</style></noscript>
+</body>
+</html>
